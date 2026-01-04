@@ -1,0 +1,11 @@
+{
+  "name": "simple_app",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx electron main.js"
+  },
+  "packageManager": "yarn@4.6.0",
+  "devDependencies": {
+    "electron": "^39.2.7"
+  }
+}
